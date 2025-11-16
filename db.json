@@ -1,11 +1,8 @@
 {
   "profile": {
     "image": "/pic.jpg",
-    "id": 1,
     "name": "Kirojan, Christiano Lovely",
-    "title": "Mahasiswa / Frontend Developer",
-    "location": "Indonesia",
-    "summary": "Mahasiswa yang fokus pada pengembangan frontend menggunakan React, Vite, dan TailwindCSS. Memiliki ketertarikan pada UI/UX dan pembuatan website modern.",
+    "experience": "I've had a passion for gaming for the past few years. I usually spend my free time trying out various types of games, from strategy games to adventure games, to online games with friends. For me, gaming isn't just entertainment; it's also a way to learn to think quickly, strategize, and enhance my creativity. I also enjoy keeping up with the latest game developments, reading tips and tricks, and watching streams of my favorite games to broaden my knowledge and experience. This hobby has made me more patient in facing challenges and more open to collaborating with others in team games.",
     "skills": [
       "Mobile Legend",
       "Rules of Survival",
@@ -13,21 +10,5 @@
       "Arena of Valor",
       "Valorant"
     ]
-  },
-  "experience": [
-    {
-      "id": 1,
-      "role": "Frontend Intern",
-      "company": "Startup Contoh",
-      "year": "2024",
-      "desc": "Membangun komponen UI, integrasi REST API, dan melakukan optimasi performa website."
-    },
-    {
-      "id": 2,
-      "role": "UI Designer Freelance",
-      "company": "Project Mandiri",
-      "year": "2023",
-      "desc": "Merancang tampilan antarmuka sederhana dengan prinsip UI/UX dan membuat prototipe figma."
-    }
-  ]
+  }
 }
