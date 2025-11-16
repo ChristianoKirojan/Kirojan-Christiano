@@ -1,20 +1,17 @@
 {
   "profile": {
-    "image": "pic.jpg",
+    "image": "/pic.jpg",
     "id": 1,
-    "name": "Christian",
+    "name": "Kirojan, Christiano Lovely",
     "title": "Mahasiswa / Frontend Developer",
     "location": "Indonesia",
     "summary": "Mahasiswa yang fokus pada pengembangan frontend menggunakan React, Vite, dan TailwindCSS. Memiliki ketertarikan pada UI/UX dan pembuatan website modern.",
     "skills": [
-      "HTML",
-      "CSS",
-      "TailwindCSS",
-      "JavaScript",
-      "TypeScript",
-      "React",
-      "Vite",
-      "Git"
+      "Mobile Legend",
+      "Rules of Survival",
+      "PUBG",
+      "Arena of Valor",
+      "Valorant"
     ]
   },
   "experience": [

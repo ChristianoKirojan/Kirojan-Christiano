@@ -4,34 +4,46 @@ import RestAPI from "../RestAPI";
 const Home = () => {
   return (
     <main className="container mx-auto mt-8 px-6 space-y-6" id="home">
-      <section className="bg-blue-50 p-6 rounded-lg shadow-md">
-        <h2 className="text-2xl font-bold text-gray-800 mb-2">Welcome!</h2>
-        <p className="text-gray-700">
-          Hello! I am Faimel, a frontend developer focused on creating clean,
-          responsive, and accessible web applications.
-        </p>
+      <section className="bg-blue-50 p-6 rounded-lg shadow-md flex items-start gap-6">
+        
+        <img
+          src="/pic.jpg"
+          alt="Christiano Lovely"
+          className="w-24 h-24 rounded-full object-cover"
+        />
+        <div>
+          <h2 className="text-2xl font-bold text-gray-800 mb-2">
+            Kirojan, Christiano Lovely
+          </h2>
+          <ul className="text-gray-700 list-disc list-inside">
+            <li>Fakultas Ilmu Komputer</li>
+            <li>Informatika</li>
+          </ul>
+        </div>
       </section>
 
       <section className="bg-green-50 p-6 rounded-lg shadow-md">
         <h3 className="text-xl font-semibold text-gray-800 mb-2">Skills</h3>
         <ul className="list-disc list-inside text-gray-700">
-          <li>React, Vite, Tailwind CSS</li>
-          <li>JavaScript, HTML, CSS</li>
+          <li>Mobile Legend</li>
+          <li>Rules of Survival</li>
           <li>Responsive Design & Accessibility</li>
+          <li>PUBG</li>
+          <li>Arena of Valor</li>
+          <li>Valorant</li>
         </ul>
       </section>
 
       <section className="bg-yellow-50 p-6 rounded-lg shadow-md">
         <h3 className="text-xl font-semibold text-gray-800 mb-2">Projects</h3>
         <p className="text-gray-700">
-          You can explore my projects on GitHub. Focused on clean UI, fast
-          performance, and user-friendly experience.
+          Mid exam project where this project creates a website about ourselves
         </p>
       </section>
 
       <section className="bg-gray-50 p-6 rounded-lg shadow-md">
         <h3 className="text-xl font-semibold text-gray-800 mb-4">
-          Profile & Experience
+          Profile
         </h3>
         <RestAPI />
       </section>
